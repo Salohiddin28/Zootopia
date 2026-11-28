@@ -583,7 +583,7 @@ async def open_link_essential_1(callback: CallbackQuery):
 @dp.callback_query(F.data == 'essential_2')
 async def open_link_essential_2(callback: CallbackQuery):
     pdf_id = "BQACAgIAAxkBAAMJawnjUeMSyYiweHUVAn8rSnFWIAIAAi8kAAJ7oFhLBSLAz59zKpk9BA"
-    await callback.message.answer_document(document=pdf_id, caption="Essential 1 faqat lug'at \neng - uzb tarjimasi 📚",
+    await callback.message.answer_document(document=pdf_id, caption="Essential 2 faqat lug'at \neng - uzb tarjimasi 📚",
                                            protect_content=True)
     await callback.answer()
 
@@ -591,7 +591,7 @@ async def open_link_essential_2(callback: CallbackQuery):
 @dp.callback_query(F.data == 'essential_3')
 async def open_link_essential_3(callback: CallbackQuery):
     pdf_id = "BQACAgIAAxkBAAMDawnhnL14EvIpJh5IpF6ljr0CLpMAAnkkAALnymhLYJvravCa55Q9BA"
-    await callback.message.answer_document(document=pdf_id, caption="Essential 1 faqat lug'at \neng - uzb tarjimasi 📚",
+    await callback.message.answer_document(document=pdf_id, caption="Essential 3 faqat lug'at \neng - uzb tarjimasi 📚",
                                            protect_content=True)
     await callback.answer()
 
@@ -599,15 +599,15 @@ async def open_link_essential_3(callback: CallbackQuery):
 @dp.callback_query(F.data == 'essential_4')
 async def open_link_essential_4(callback: CallbackQuery):
     pdf_id = "BQACAgIAAxkBAAMKawnjUSkAARod2ZC7lob4ljZd3tcpAALzIwACZVx4S6eIp9W8a5JPPQQ"
-    await callback.message.answer_document(document=pdf_id, caption="Essential 1 faqat lug'at \neng - uzb tarjimasi 📚",
+    await callback.message.answer_document(document=pdf_id, caption="Essential 4 faqat lug'at \neng - uzb tarjimasi 📚",
                                            protect_content=True)
     await callback.answer()
 
 
 @dp.callback_query(F.data == 'essential_5')
 async def open_link_essential_5(callback: CallbackQuery):
-    pdf_id = "BQACAgIAAxkBAAMLawnjUT5sCgTkxgsv-PbEmlj-oesAAtcnAAJWsohLdrU0sJLYEbc9BA"
-    await callback.message.answer_document(document=pdf_id, caption="Essential 1 faqat lug'at \neng - uzb tarjimasi 📚",
+    pdf_id = "BQACAgIAAxkBAAP_awpiB1W1HGed18GfOVetlKqtmVoAAtcnAAJWsohL8rRi3wIpCe89BA"
+    await callback.message.answer_document(document=pdf_id, caption="Essential 5 faqat lug'at \neng - uzb tarjimasi 📚",
                                            protect_content=True)
     await callback.answer()
 
