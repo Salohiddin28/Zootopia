@@ -566,7 +566,7 @@ async def back_to_main(callback: CallbackQuery, state: FSMContext):
 
 @dp.callback_query(F.data == 'essential_1')
 async def open_link_essential_1(callback: CallbackQuery):
-    pdf_id = "BQACAgIAAxkBAAMIawnjUay0E3ou8SfwHHhWUion4fgAAtsgAAJ7oFBLkRnHx1ufizM9BA"
+    pdf_id = "BQACAgIAAxkBAAIBCWsKY0hK8wHCFrcfRf3TI3W8oRZUAALbIAACe6BQSwNe8hcRc9LYPQQ"
 
     try:
         await callback.message.answer_document(
@@ -582,7 +582,7 @@ async def open_link_essential_1(callback: CallbackQuery):
 
 @dp.callback_query(F.data == 'essential_2')
 async def open_link_essential_2(callback: CallbackQuery):
-    pdf_id = "BQACAgIAAxkBAAMJawnjUeMSyYiweHUVAn8rSnFWIAIAAi8kAAJ7oFhLBSLAz59zKpk9BA"
+    pdf_id = "BQACAgIAAxkBAAIBCmsKY0i4iGLqWYUIrcB-RHAMVQmUAAIvJAACe6BYS5UcxJl6gDrAPQQ"
     await callback.message.answer_document(document=pdf_id, caption="Essential 2 faqat lug'at \neng - uzb tarjimasi 📚",
                                            protect_content=True)
     await callback.answer()
@@ -590,7 +590,7 @@ async def open_link_essential_2(callback: CallbackQuery):
 
 @dp.callback_query(F.data == 'essential_3')
 async def open_link_essential_3(callback: CallbackQuery):
-    pdf_id = "BQACAgIAAxkBAAMDawnhnL14EvIpJh5IpF6ljr0CLpMAAnkkAALnymhLYJvravCa55Q9BA"
+    pdf_id = "BQACAgIAAxkBAAIBC2sKY0ixNhovAAFU9n3DlDtYxigDDwACeSQAAufKaEsW6bE3grvG6z0E"
     await callback.message.answer_document(document=pdf_id, caption="Essential 3 faqat lug'at \neng - uzb tarjimasi 📚",
                                            protect_content=True)
     await callback.answer()
@@ -598,7 +598,7 @@ async def open_link_essential_3(callback: CallbackQuery):
 
 @dp.callback_query(F.data == 'essential_4')
 async def open_link_essential_4(callback: CallbackQuery):
-    pdf_id = "BQACAgIAAxkBAAMKawnjUSkAARod2ZC7lob4ljZd3tcpAALzIwACZVx4S6eIp9W8a5JPPQQ"
+    pdf_id = "BQACAgIAAxkBAAIBDGsKY0hk_A483c_Vihsz64XrO1HeAALzIwACZVx4S_LJme4vi5r0PQQ"
     await callback.message.answer_document(document=pdf_id, caption="Essential 4 faqat lug'at \neng - uzb tarjimasi 📚",
                                            protect_content=True)
     await callback.answer()
@@ -614,7 +614,7 @@ async def open_link_essential_5(callback: CallbackQuery):
 
 @dp.callback_query(F.data == 'destination_b1')
 async def open_link_1(callback: CallbackQuery):
-    pdf_id = "BQACAgIAAxkBAAMgawnlXyuwSyM-TXWoR2SG2lu2EgEAArkdAAJUExFI37frpPwosPU9BA"
+    pdf_id = "BQACAgIAAxkBAAIBG2sKZGW7MoohxlKnI86g-DpjuyjAAAK5HQACVBMRSBRMC6x67m53PQQ"
     await callback.message.answer_document(document=pdf_id, caption="Destination B1 O'zbekcha tarjimasi bilan",
                                            protect_content=True)
     await callback.answer()
@@ -622,7 +622,7 @@ async def open_link_1(callback: CallbackQuery):
 
 @dp.callback_query(F.data == 'destination_b1_grammar')
 async def open_link_1(callback: CallbackQuery):
-    pdf_id = "BQACAgIAAxkBAAMhawnlX_yU2SPcNCPiXG4DFC5FJYsAAqsYAAJV2TFIvmFYOV3yOec9BA"
+    pdf_id = "BQACAgIAAxkBAAIBHGsKZGWAke24KKFYhqy8veIdWWmvAAKrGAACVdkxSIjnX50hs-HHPQQ"
     await callback.message.answer_document(document=pdf_id,
                                            caption="Destination B1 O'zbekcha tarjimasi bilan",
                                            protect_content=True)
