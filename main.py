@@ -567,9 +567,17 @@ async def back_to_main(callback: CallbackQuery, state: FSMContext):
 @dp.callback_query(F.data == 'essential_1')
 async def open_link_essential_1(callback: CallbackQuery):
     pdf_id = "BQACAgIAAxkBAAMIawnjUay0E3ou8SfwHHhWUion4fgAAtsgAAJ7oFBLkRnHx1ufizM9BA"
-    await callback.message.answer_document(document=pdf_id, caption="Essential 1 faqat lug'at \neng - uzb tarjimasi 📚",
-                                           protect_content=True)
-    await callback.answer()
+
+    try:
+        await callback.message.answer_document(
+            document=pdf_id,
+            caption="Essential 1 faqat lug'at\neng - uzb tarjimasi 📚",
+            protect_content=True
+        )
+        await callback.answer("Kitob yuborildi!")
+    except Exception as e:
+        print(f"XATOLIK: {e}")
+        await callback.answer("Kitobni yuborishda xatolik!", show_alert=True)
 
 
 @dp.callback_query(F.data == 'essential_2')
